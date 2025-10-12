@@ -6,11 +6,18 @@ Before this please read:
 The full OpenAPI specification is available at:
 [api-docs.json](api-docs.json)
 
-## Authentication
-[auth](images/auth.png)
-[user](images/user.png)
-[vendor](images/vendor.png)
-[products](images/product.png)
-[orders](images/order.png)
-[cart](images/cart.png)
+## Endpoints
+
+### Authentication
+![auth](images/auth.png)
+### User
+![user](images/user.png)
+### Vendors
+![vendor](images/vendor.png)
+### Products
+![products](images/product.png)
+### Orders
+![orders](images/order.png)
+### Carts
+![cart](images/cart.png)
 
